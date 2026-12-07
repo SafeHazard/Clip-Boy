@@ -3,7 +3,7 @@
 Clip-Boy is an open-source DEF CON electronic badge with a digital wasteland
 survivor soul, running on an ESP32-S3 with an LVGL touch UI.
 
-> **Want one?** https://brycebadges.com  -  Docs & help: https://safehazard.github.io/Clip-Boy
+> Docs & help: https://safehazard.github.io/Clip-Boy
 
 ## Who built this
 Clip-Boy is Bryce's project. He did the PCB design, the enclosure, and the
